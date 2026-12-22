@@ -50,3 +50,9 @@ const projects: Project[] = [
 export async function getProjects(): Promise<Project[]> {
   return projects;
 }
+
+export async function getProjectBySlug(slug: string): Promise<Project | undefined> {
+  return projects.find(function (project) {
+    return project.slug === slug;
+  });
+}
