@@ -4,6 +4,7 @@ import heroWood from "@/public/images/hero-wood.jpg";
 
 import { Armchair, Paintbrush, House } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import RecentProjects from "@/components/recent-projects";
 
 const services = [
   {
@@ -70,6 +71,7 @@ export default function Home() {
           })}
         </div>
       </section>
+            <RecentProjects />
     </main>
   );
 }
