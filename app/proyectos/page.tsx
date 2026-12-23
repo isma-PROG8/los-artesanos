@@ -6,7 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 export const revalidate = 60;
 
 export default async function ProjectsPage() {
-  const projects = await getProjects();
+    const projects = await getProjects();
 
   return (
     <main className="mx-auto max-w-6xl px-6 py-12">
