@@ -6,6 +6,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 export const revalidate = 60;
 
 export default async function ProjectsPage() {
+  //  throw new Error("Error de prueba");
     const projects = await getProjects();
 
   return (
