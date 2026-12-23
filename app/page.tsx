@@ -1,10 +1,11 @@
+import { Suspense } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import heroWood from "@/public/images/hero-wood.jpg";
-
 import { Armchair, Paintbrush, House } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import RecentProjects from "@/components/recent-projects";
+import RecentProjectsSkeleton from "@/components/recent-projects-skeleton";
 
 const services = [
   {
@@ -71,7 +72,9 @@ export default function Home() {
           })}
         </div>
       </section>
-            <RecentProjects />
+      <Suspense fallback={<RecentProjectsSkeleton />}>
+        <RecentProjects />
+      </Suspense>
     </main>
   );
 }
