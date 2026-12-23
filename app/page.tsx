@@ -2,6 +2,27 @@ import Image from "next/image";
 import Link from "next/link";
 import heroWood from "@/public/images/hero-wood.jpg";
 
+import { Armchair, Paintbrush, House } from "lucide-react";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+
+const services = [
+  {
+    title: "Muebles a medida",
+    description: "Diseñamos y fabricamos mesas, armarios y estanterías adaptados a tu espacio y a tu estilo.",
+    icon: Armchair,
+  },
+  {
+    title: "Restauración",
+    description: "Recuperamos muebles antiguos respetando su historia: reparación, lijado y acabados tradicionales.",
+    icon: Paintbrush,
+  },
+  {
+    title: "Carpintería estructural",
+    description: "Vigas, escaleras, altillos y revestimientos de madera hechos para durar.",
+    icon: House,
+  },
+];
+
 export default function Home() {
   return (
     <main>
@@ -27,6 +48,26 @@ export default function Home() {
           >
             Ver proyectos
           </Link>
+        </div>
+      </section>
+
+            <section className="mx-auto max-w-6xl px-6 py-16">
+        <h2 className="text-3xl font-bold">Nuestros servicios</h2>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {services.map(function (service) {
+            const Icon = service.icon;
+            return (
+              <Card key={service.title}>
+                <CardHeader>
+                  <Icon className="size-8 text-primary" aria-hidden="true" />
+                  <CardTitle className="mt-2 font-heading text-xl">{service.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-muted-foreground">{service.description}</p>
+                </CardContent>
+              </Card>
+            );
+          })}
         </div>
       </section>
     </main>
