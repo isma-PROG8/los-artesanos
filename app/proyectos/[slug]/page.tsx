@@ -1,7 +1,8 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { getProjects, getProjectBySlug } from "@/data/projects";
-import type { Metadata } from "next";
+
 
 export async function generateStaticParams() {
   const projects = await getProjects();
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: PageProps<"/proyectos/[slug]"
   }
 
   return {
-    title: `${project.title} | Carpintería Los Artesanos`,
+    title: project.title,
     description: project.description,
   };
 }

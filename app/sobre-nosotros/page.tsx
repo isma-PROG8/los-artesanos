@@ -1,5 +1,12 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import heroWood from "@/public/images/hero-wood.jpg";
+
+export const metadata: Metadata = {
+  title: "Sobre nosotros",
+  description: "Conoce la historia de Carpintería Los Artesanos, taller familiar desde 1987, y nuestro proceso artesanal paso a paso.",
+};
+
 
 const steps = [
   {

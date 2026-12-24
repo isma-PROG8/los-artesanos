@@ -1,4 +1,10 @@
 import ContactForm from "@/components/contact-form";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Contacto",
+  description: "Cuéntanos tu proyecto: escríbenos y te responderemos lo antes posible con un presupuesto sin compromiso.",
+};
 
 export default function ContactPage() {
   return (

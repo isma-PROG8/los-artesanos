@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { getProjects } from "@/data/projects";
@@ -5,8 +6,13 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 export const revalidate = 60;
 
+export const metadata: Metadata = {
+  title: "Proyectos",
+  description: "Galería de trabajos de Carpintería Los Artesanos: mesas de madera maciza, reformas, restauraciones y escaleras a medida.",
+};
+
 export default async function ProjectsPage() {
-  //  throw new Error("Error de prueba");
+   // throw new Error("Error de prueba");
     const projects = await getProjects();
 
   return (
