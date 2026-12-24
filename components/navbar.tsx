@@ -1,10 +1,12 @@
 import Link from "next/link";
+import LogoIcon from "@/components/logo-icon";
 
 export default function Navbar() {
   return (
     <header className="bg-primary text-primary-foreground">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <Link href="/" className="font-heading text-xl font-bold">
+                <Link href="/" className="flex items-center gap-3 font-heading text-xl font-bold">
+          <LogoIcon className="size-10" />
           Carpintería Los Artesanos
         </Link>
         <ul className="flex gap-6">
