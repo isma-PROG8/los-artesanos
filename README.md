@@ -2,7 +2,7 @@
 
 Web corporativa para **Carpintería Los Artesanos**, un taller de carpintería artesanal ficticio. Es fácil de navegar y muy rápida, porque casi todas sus páginas se generan de antemano en el servidor. Es el proyecto de la Fase 6 del bootcamp de The Corner Studios, hecho con Next.js.
 
-**Web desplegada:** _pendiente de desplegar en Vercel_
+**Web desplegada:** https://los-artesanos-chi.vercel.app
 
 ## Qué puede hacer el visitante
 
